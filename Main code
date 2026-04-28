@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Satyam Gupta | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=2.0" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-900 scroll-smooth">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow fixed w-full z-10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-blue-600">Satyam Gupta</h1>
+      <div class="space-x-6 hidden md:block">
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#skills" class="hover:text-blue-600">Skills</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-32 pb-20 text-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <h2 class="text-4xl font-bold mb-4">Hi, I'm Satyam👋</h2>
+    <p class="text-lg mb-6">B.Tech CSE Student | Frontend Web Developer and also an enthusiast DSA learner</p>
+    <a href="#projects" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200">
+      View My Work
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-5xl mx-auto px-6 py-16">
+    <h3 class="text-3xl font-bold mb-4 text-center">About Me</h3>
+    <p class="text-gray-700 text-center leading-relaxed">
+      I am a Computer Science Engineering student passionate about web development.
+      I enjoy creating clean, responsive, and user-friendly websites using modern
+      technologies like HTML, CSS, JavaScript, and Tailwind CSS.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-white py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-8 text-center">My Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-blue-100 py-4 rounded shadow">HTML</div>
+        <div class="bg-blue-100 py-4 rounded shadow">CSS</div>
+        <div class="bg-blue-100 py-4 rounded shadow">Tailwind CSS</div>
+        <div class="bg-blue-100 py-4 rounded shadow">JavaScript</div>
+        <div class="bg-blue-100 py-4 rounded shadow">C / C++</div>
+        <div class="bg-blue-100 py-4 rounded shadow">Data Structures</div>
+        <div class="bg-blue-100 py-4 rounded shadow">Git & GitHub</div>
+        <div class="bg-blue-100 py-4 rounded shadow">Problem Solving</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-8 text-center">Projects</h3>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Project 1 -->
+        <div class="bg-white p-6 rounded shadow">
+          <h4 class="text-xl font-semibold mb-2">Portfolio Website</h4>
+          <p class="text-gray-600 mb-4">
+            A responsive personal portfolio website built using HTML and Tailwind CSS.
+          </p>
+          <span class="text-sm text-blue-600 font-semibold">HTML • Tailwind CSS</span>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-white p-6 rounded shadow">
+          <h4 class="text-xl font-semibold mb-2">Resume Builder</h4>
+          <p class="text-gray-600 mb-4">
+            A simple resume builder project that allows users to showcase their details.
+          </p>
+          <span class="text-sm text-blue-600 font-semibold">HTML • CSS • JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-indigo-600 text-white py-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-4">Contact Me</h3>
+      <p class="mb-2">📧 Email: satyamhere006@gmail.co , 📞Phone no. 9425825899  
+      </p>
+      <p class="mb-6">📍 India</p>
+      <p class="text-sm text-indigo-250">
+        © 2026 Satyam Gupta. All rights reserved.
+      </p>
+    </div>
+  </section>
+
+</body>
+</html>
